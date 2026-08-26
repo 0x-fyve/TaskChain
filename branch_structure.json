@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "feature/dispute-evidence-ui-183",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "feature/dispute-evidence-ui-183": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "feature/dispute-evidence-ui-183",
+    "origin"
+  ]
+}
